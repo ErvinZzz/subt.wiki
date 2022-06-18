@@ -1,1 +1,1 @@
-[Install](https://github.com/ErvinZzz/subt/wiki/Install)
+# [Install](https://github.com/ErvinZzz/subt/wiki/Install)
