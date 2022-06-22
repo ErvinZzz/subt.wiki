@@ -13,4 +13,8 @@ Welcome to the subt wiki!
 [autonomous_exploration_development_environment](https://github.com/ErvinZzz/autonomous_exploration_development_environment)
 
 ### Exploration Framework
+For wheeled robot:
 [Tare-planner](https://github.com/caochao39/tare_planner)
+
+For UAV:
+[FUEL](https://github.com/ErvinZzz/FUEL)
