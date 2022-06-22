@@ -13,6 +13,11 @@
 ## Exploration Framework
 [Tare-planner](https://github.com/caochao39/tare_planner)
 
+```
+rosdep update
+rosdep install -y --from-paths src --ignore-src --rosdistro $ROS_DISTRO
+```
+
 
 
 
