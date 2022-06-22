@@ -3,5 +3,3 @@ Welcome to the subt wiki!
 ## Tested Environment
 
 18.04 + Melodic + Nvidia 450 GPU driver
-
-[Install](https://github.com/ErvinZzz/subt/wiki/Install)
