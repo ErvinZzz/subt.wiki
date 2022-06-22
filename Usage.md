@@ -11,14 +11,14 @@ roslaunch fast_lio mapping_velodyne.launch
 
 ```
 
-### 2. Launch the Interface and Local Planner
+### 3. Launch the Interface and Local Planner
 
 ```
 roslaunch vehicle_simulator system_X1_exp_simulation.launch
 
 ```
 
-### 3. Launch the Exploration Framework
+### 4. Launch the Exploration Framework
 
 ```
 roslaunch tare_planner explore_tunnel.launch
